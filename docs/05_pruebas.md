@@ -32,6 +32,11 @@ guardar → Redactar nota.
 
 **Verificación:** las cifras coinciden con la tabla «Datos enviados».
 
+![Alerta de Protección Patrimonial](evidencias/alerta_proteccion_patrimonial.png)
+
+En los 8 trimestres de prueba el modelo estimó siempre «No sube» para esta unión
+y acertó 4. Con datos a jun-26 no anticipó el salto del IMOR de 25.57% a 91.38%.
+
 ![Nota redactada por la IA en línea](evidencias/nota_en_linea.png)
 
 La comprobación automática solo revisa que los números existan en los datos. La
@@ -39,7 +44,7 @@ redacción debe revisarse: en una corrida llamó «variación» a lo que es una
 diferencia de nivel frente a la mediana del sector.
 
 ## Caso 2: consulta a la ley (verificada contra el documento)
-**Pregunta:** ¿Cuál es el capital mínimo que debe tener una unión de crédito?
+**Pregunta:** ¿Cuál es el capital mínimo de una unión de crédito?
 
 **Respuesta de Qwen:** según el nivel de operaciones, el equivalente a 2,000,000
 (nivel I), 3,000,000 (nivel II) y 5,000,000 (nivel III) de unidades de inversión.
@@ -48,6 +53,8 @@ diferencia de nivel frente a la mediana del sector.
 página 8 del PDF.
 
 **Verificación:** el artículo 18, fracciones I a III, dice esas tres cantidades.
+
+![Respuesta con artículo, página y texto usado](evidencias/documento_capital_minimo.png)
 
 ## Caso 3: consulta al boletín
 **Pregunta:** ¿Cuántas uniones estaban en operación al cierre de septiembre de 2026?
@@ -63,6 +70,10 @@ mismo pasaje añade que 59 enviaron información, dato que la respuesta omitió.
 | Periodo `abc` | 422, «El periodo debe ser un número…» |
 | Pregunta de menos de 3 o más de 300 caracteres | 422, «Escriba una pregunta de 3 a 300 caracteres.» |
 | Pregunta ajena a los documentos | Se avisa que no hay pasaje y no se llama a la IA |
+
+En pantalla, con el periodo `2aaabbb_2`:
+
+![Aviso por periodo no válido](evidencias/entrada_no_valida.png)
 
 ## Servidor apagado
 La pantalla indica cómo encenderlo y no se cae.
