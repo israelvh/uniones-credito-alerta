@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.env
+*.db
+# originales de la CNBV y sal de anonimización: no se suben
+datos/*
+!datos/procesados/
+# documento del curso
+MTW410_*.pdf
